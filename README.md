@@ -1,5 +1,7 @@
 # Andy's Explorers Backpack
 
+![Andy's Explorers Backpack hero artwork](Andys-Explorers-Backpack-Hero-16x9.png)
+
 Andy's Explorers Backpack is a survival-first modular backpack add-on for Minecraft Bedrock 26.40+. Equip it in the off-hand, deploy it as a real chest-style container, and expand it from 27 to 72 slots while preserving complete native ItemStack data—including filled Shulker Boxes.
 
 **Current release:** 0.6.10  

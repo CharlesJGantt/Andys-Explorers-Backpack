@@ -4,9 +4,9 @@
 
 Andy's Explorers Backpack is a survival-first modular backpack add-on for Minecraft Bedrock 26.40+. Equip it in the off-hand, deploy it as a real chest-style container, and expand it from 27 to 72 slots while preserving complete native ItemStack data—including filled Shulker Boxes.
 
-**Current release:** 0.6.10  
-**Download:** `Andys_Explorers_Backpack_0.6.10.mcaddon`  
-**SHA-256:** `916EF716779746FF95BEE3C43BC14F4D15CFB03114771507B3AB2A83F1F86F34`
+**Current release:** 0.6.15  
+**Download:** [Andys_Explorers_Backpack_0.6.15.mcaddon](Andys_Explorers_Backpack_0.6.15.mcaddon)  
+**SHA-256:** `1217A060453BC59C595CDC8729FBF793EF32573CC93499A5FEDA009C51F053DB`
 
 ## Highlights
 
@@ -51,6 +51,13 @@ Andy's Explorers Backpack is a survival-first modular backpack add-on for Minecr
 - The Camping tab gives the Campsite Kit its own labeled third row and actual kit silhouette, separate from Bed, food, fuel, journal, bucket, and Campfire supplies.
 
 The signed in-game Explorer's Guidebook contains every unlock cost and usage instruction across native Bedrock book pages. The complete public feature reference and troubleshooting guide are also available on the official CurseForge project page.
+
+## 0.6.15 Storage Tabs
+
+- Storage tabs now match the modules you have unlocked: Main only, Main + Bulk, Main + Camping, or all three.
+- Bulk Storage and Camping pages are created only after those modules are unlocked, so tab labels and pages stay in sync.
+- The backpack opens on Main Storage with correctly numbered tab controls.
+- Storage contents, upgrades, campsite, recovery, and other gameplay are unchanged. Import this build over 0.6.10; no reconfiguration is required.
 
 ## 0.6.10 Initial Release
 

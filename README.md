@@ -4,9 +4,9 @@
 
 Andy's Explorers Backpack is a survival-first modular backpack add-on for Minecraft Bedrock 26.40+. Equip it in the off-hand, deploy it as a real chest-style container, and expand it from 27 to 72 slots while preserving complete native ItemStack data—including filled Shulker Boxes.
 
-**Current release:** 0.6.15  
-**Download:** [Andys_Explorers_Backpack_0.6.15.mcaddon](Andys_Explorers_Backpack_0.6.15.mcaddon)  
-**SHA-256:** `1217A060453BC59C595CDC8729FBF793EF32573CC93499A5FEDA009C51F053DB`
+**Current release:** 0.6.20  
+**Download:** [Andys_Explorers_Backpack_0.6.20.mcaddon](Andys_Explorers_Backpack_0.6.20.mcaddon)  
+**SHA-256:** `7D0782FDCCD6A6798634926CFB93766F7C14A2F073B27B883C8FCC4D7839F09C`
 
 ## Highlights
 
@@ -45,12 +45,36 @@ Andy's Explorers Backpack is a survival-first modular backpack add-on for Minecr
 - Permanent upgrades and settings survive loss, but a newly crafted replacement starts empty.
 - Full storage never authorizes Magnet or Vacuum to delete an item; rejected stacks remain in the world.
 - The campsite is an original add-on-authored travel camp, not a copied vanilla Abandoned Camp.
-- The Campsite Kit lives in its dedicated Camping pocket. Its tall intact tent uses the dominant wool color paid, includes a functional native bed, chest, and three lanterns, and packs up through its campfire only after safe block and cargo validation.
+- The Campsite Kit lives in its dedicated Camping pocket. Its tall intact tent uses the dominant wool color paid, includes a functional native bed, chest, and three lanterns, and packs up through its campfire only after safe block validation.
+- The campsite chest is owner-linked storage. Its contents are archived on pack-up and returned inside the chest on the owner's next deployment, matching Andy's Portable Campsite; nothing moves into backpack storage and nothing drops on the ground.
 - A recovered Campsite Kit is verified and archived in that pocket before pack-up reports success; inventory and feet are safe fallbacks if the pocket cannot be persisted.
 - Expedition & Recovery includes a guarded Restore Missing Kit action for saves affected by earlier beta builds.
 - The Camping tab gives the Campsite Kit its own labeled third row and actual kit silhouette, separate from Bed, food, fuel, journal, bucket, and Campfire supplies.
 
 The signed in-game Explorer's Guidebook contains every unlock cost and usage instruction across native Bedrock book pages. The complete public feature reference and troubleshooting guide are also available on the official CurseForge project page.
+
+## 0.6.20 Campsite Chest Parity
+
+- The campsite chest keeps its own contents. Pack-up archives the chest and everything inside it to the owner, and that cargo returns inside the chest on the next deployment.
+- Pack-up no longer routes chest stacks into backpack storage, no longer needs free Main or Bulk capacity, and no longer requires the backpack in the off-hand.
+- Nothing drops on the ground during pack-up, and the chest no longer has to be emptied first.
+- Pack-up is still refused when a temporary camp piece was changed, and is now also refused when the chest cannot be emptied safely, which happens if a player-placed chest is set against the campsite chest to form one large chest.
+- This brings the built-in campsite to full parity with the standalone Andy's Portable Campsite add-on. Each edition keeps its own separate cargo archive if both are installed.
+- Items moved into backpack storage by earlier versions stay where they are.
+- Storage tiers, modules, pockets, Bulk Filters, recovery, camp geometry, and Comforting Campfires hearth compatibility are unchanged.
+
+## 0.6.18 Comforting Campfires Compatibility
+
+- Added optional Andy's Comforting Campfires compatibility to the built-in Campsite Kit, matching the contract Comforting Campfires 0.1.10 documents.
+- The Campsite Kit unlock also requires one Campfire, Soul Campfire, Comforting Campfire, Comforting Soul Campfire, Hearthfire Campfire, or Hearthfire Soul Campfire. Whichever is actually paid becomes the tent's permanent hearth.
+- A Comforting or Hearthfire hearth is registered with Comforting Campfires on deployment and unregistered before pack-up removes the block. Both calls are wrapped safely, so the camp works whether or not that add-on is installed.
+- Community Comfort tiers are not accepted, matching Comforting Campfires' own portable-lifecycle limits.
+
+## 0.6.17 Campsite Tent Pole
+
+- Moved all three stacked center fence supports one block back onto the first floor block inside the tent opening.
+- The supports now form the intended center tent pole rather than sitting too far forward with the exterior lantern posts.
+- Backpack storage, modules, campsite cargo, campfire position, and recipes are unchanged.
 
 ## 0.6.15 Storage Tabs
 

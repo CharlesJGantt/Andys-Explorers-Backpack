@@ -4,9 +4,9 @@
 
 Andy's Explorers Backpack is a survival-first modular backpack add-on for Minecraft Bedrock 26.40+. Equip it in the off-hand, deploy it as a real chest-style container, and expand it from 27 to 72 slots while preserving complete native ItemStack data—including filled Shulker Boxes.
 
-**Current release:** 0.6.20  
-**Download:** [Andys_Explorers_Backpack_0.6.20.mcaddon](Andys_Explorers_Backpack_0.6.20.mcaddon)  
-**SHA-256:** `7D0782FDCCD6A6798634926CFB93766F7C14A2F073B27B883C8FCC4D7839F09C`
+**Current release:** 0.6.21  
+**Download:** [Andys_Explorers_Backpack_0.6.21.mcaddon](Andys_Explorers_Backpack_0.6.21.mcaddon)  
+**SHA-256:** `E9269828C0C0A131C1ED8E2A7856675576B3B561B1BB22F006B624490C6EDD27`
 
 ## Highlights
 
@@ -45,13 +45,24 @@ Andy's Explorers Backpack is a survival-first modular backpack add-on for Minecr
 - Permanent upgrades and settings survive loss, but a newly crafted replacement starts empty.
 - Full storage never authorizes Magnet or Vacuum to delete an item; rejected stacks remain in the world.
 - The campsite is an original add-on-authored travel camp, not a copied vanilla Abandoned Camp.
-- The Campsite Kit lives in its dedicated Camping pocket. Its tall intact tent uses the dominant wool color paid, includes a functional native bed, chest, and three lanterns, and packs up through its campfire only after safe block validation.
+- The Campsite Kit lives in its dedicated Camping pocket. Its tall intact tent uses the single wool color paid, includes a functional native bed, chest, and three lanterns of whichever lantern was paid, and packs up through its campfire only after safe block validation.
 - The campsite chest is owner-linked storage. Its contents are archived on pack-up and returned inside the chest on the owner's next deployment, matching Andy's Portable Campsite; nothing moves into backpack storage and nothing drops on the ground.
 - A recovered Campsite Kit is verified and archived in that pocket before pack-up reports success; inventory and feet are safe fallbacks if the pocket cannot be persisted.
 - Expedition & Recovery includes a guarded Restore Missing Kit action for saves affected by earlier beta builds.
 - The Camping tab gives the Campsite Kit its own labeled third row and actual kit silhouette, separate from Bed, food, fuel, journal, bucket, and Campfire supplies.
 
 The signed in-game Explorer's Guidebook contains every unlock cost and usage instruction across native Bedrock book pages. The complete public feature reference and troubleshooting guide are also available on the official CurseForge project page.
+
+## 0.6.21 Campsite Cost, Lanterns, and Placement Safety
+
+- The Campsite Kit cost is now priced against what the camp actually places: 44 Wool Blocks of one color, 3 matching Lanterns, 1 Bed, 1 Campfire, 12 Leather, and 2 Tripwire Hooks. Charcoal is no longer required and leather drops from 64 to 12.
+- The 44 wool must all be one color; mixed-color payments no longer buy the kit, replacing the old dominant-color rule. That color is still the permanent canvas and bed color.
+- The three lanterns you pay become the tent lighting, and every vanilla lantern is accepted, including all four copper oxidation stages and their waxed forms. All three must match each other.
+- Unwaxed copper keeps weathering while the camp stands, and packing up remembers the stage each lantern reached, so redeploying keeps the patina. Pack-up also accepts any copper stage as the camp's own lantern, which a copper camp needs in order to pack up at all.
+- Deployment now checks every cell it would occupy before placing anything. Grass, ferns, flowers, bushes, dead bush, leaves, petals, and snow layers are cleared; logs, solid blocks, liquids, and farmland or crops refuse the site and name the exact coordinate in the way. Previously the camp overwrote whatever was there, deleting it with no drops.
+- Every camp floor block must sit on solid ground, checked cell by cell, so the camp cannot overhang a ledge or water.
+- A refused site costs nothing: the kit is not consumed and no camp is started. This should also resolve the intermittent one-block hole reported near deployed camps.
+- Camps deployed before this update keep their plain lanterns and pack up normally. Existing kits, chest archives, ownership, colors, and hearth choices are unchanged.
 
 ## 0.6.20 Campsite Chest Parity
 
